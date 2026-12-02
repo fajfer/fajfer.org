@@ -76,6 +76,13 @@
     "tab": "Kubernetes",
     "items": [
       {
+        "name": "Kubestronaut",
+        "issuer": "The Linux Foundation",
+        "year": "2027",
+        "image": "/img/certs/kubestronaut.png",
+        "url": "https://www.credly.com/badges/6ddbd4e2-4f80-4c7e-a575-aea6c2376d35/public_url"
+      },
+      {
         "name": "CKS: Certified Kubernetes Security Specialist",
         "issuer": "The Linux Foundation",
         "year": "2026 - 2028",
