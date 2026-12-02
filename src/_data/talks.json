@@ -1,6 +1,16 @@
 [
   {
     "title": {
+      "en": "The REUSE Project and Automated License Management",
+      "pl": "Projekt REUSE i maszynowe zarządzanie licencjami"
+    },
+    "event": "BeSecure",
+    "eventUrl": "https://besecure.cc/",
+    "date": "2026-12-07",
+    "slidesUrl": "/slides/besecure2026/slides.html"
+  },
+  {
+    "title": {
       "en": "From phishing to production shutdowns: How much can a cyberattack cost",
       "pl": "Od phishingu do zatrzymania produkcji. Ile moze kosztować cyberatak"
     },
